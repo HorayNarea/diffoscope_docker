@@ -3,7 +3,7 @@ FROM debian:trixie-slim
 LABEL maintainer="Thomas Sänger <thomas@gecko.space>"
 
 ENV DIFFOSCOPE_VERSION=342
-ENV COREBOOT_VERSION=26.06
+ENV COREBOOT_VERSION=26.09
 
 ARG DEBIAN_FRONTEND=noninteractive
 
